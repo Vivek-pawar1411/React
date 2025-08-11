@@ -1,0 +1,22 @@
+.navbar {
+  background-color: orange;
+  padding: 10px 20px;
+}
+
+.navbar-list {
+  display: flex; /* Put items in one line */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  
+}
+
+.navbar-item {
+  margin-right: 80px;
+  color: black;
+  cursor: pointer;
+}
+
+.navbar-item:hover {
+  text-decoration: underline;
+}

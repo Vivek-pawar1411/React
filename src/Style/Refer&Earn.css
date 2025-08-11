@@ -1,0 +1,63 @@
+ .main-containerre {
+  border: 2px solid #89898a;
+  border-radius: 6px;
+  width: 60%;
+  height: 38vh;
+  margin-top: 20px;
+  margin-left:10px;
+  background-color: #f2f2f4;
+
+  
+}
+
+.refer-headerline {
+
+  
+  font-size: 1.13254rem;
+  background: #22313b;
+  height: 40px;
+  width: 100%;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  padding-top:8px;
+ 
+  border-radius: 6px 6px 0 0 ;
+}
+
+.refer-content {
+ 
+  text-align: center;
+  padding:  20px;
+}
+
+
+
+
+.refer-button {
+  height:33px;
+  width: 94%;
+  background: #22313b;
+  color: #fff;
+   border: none;
+  border-radius: 4px;
+  font-size: 1.123rem;
+  font-weight: normal; 
+  margin-left: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+
+}
+ 
+.refer-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.2rem;
+  margin-top:10px;
+}
+
+.refer-label p {
+  font-size: 2rem;
+  margin: 5px 0 15px;
+}

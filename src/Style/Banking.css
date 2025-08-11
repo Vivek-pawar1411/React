@@ -1,0 +1,36 @@
+.banking-temp-container {
+  display: flex;
+  justify-content: center; 
+  align-content: center;
+  margin-top: 20px;
+  height: 100%;
+  width: 60%;
+  padding-bottom: 20px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  background-color: aliceblue;
+  
+}
+
+.banking-title {
+  padding: 15px 0px;
+  border: 2px solid #5c5959;
+
+  text-align: center;
+   width: 100px;                  
+  height: 60px;   
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  height: 80%;
+  width: 80%;
+ 
+  
+
+  
+}
